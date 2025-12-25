@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 | For Sakshi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #ff3366;
+            --secondary: #ff85a2;
+            --dark: #0a0a0a;
+            --glass: rgba(255, 255, 255, 0.07);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background-color: var(--dark); 
+            color: white; 
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* --- BACKGROUND HEART RAIN --- */
+        #heart-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            overflow: hidden;
+            background: radial-gradient(circle at center, #1a0a1a 0%, #050505 100%);
+        }
+
+        .bg-heart {
+            position: absolute;
+            color: rgba(255, 51, 102, 0.2);
+            animation: move linear infinite;
+        }
+
+        @keyframes move {
+            0% { transform: translateY(110vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.5; }
+            90% { opacity: 0.5; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* --- LAYOUT --- */
+        section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 100px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .glass-panel {
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 40px;
+            padding: 60px 40px;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.5);
+        }
+
+        h1 { font-size: 5rem; margin-bottom: 10px; background: linear-gradient(to right, #ff3366, #ff85a2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        h2 { font-family: 'Dancing Script', cursive; font-size: 3.5rem; color: var(--secondary); margin-bottom: 20px; }
+        p { font-size: 1.2rem; line-height: 1.8; color: #ccc; max-width: 700px; margin: 0 auto; }
+
+        /* --- PHOTO GALLERY --- */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .photo-card {
+            height: 350px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+
+        .photo-card img {
+            width: 100%; height: 100%; object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .photo-card:hover img { transform: scale(1.1); }
+
+        .photo-label {
+            position: absolute; bottom: 0; width: 100%;
+            padding: 15px; background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            font-size: 0.9rem;
+        }
+
+        /* --- REASONS LIST --- */
+        .reasons {
+            text-align: left;
+            margin-top: 40px;
+            display: inline-block;
+        }
+
+        .reason-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1.3rem;
+        }
+
+        .heart-icon { color: var(--primary); }
+
+        /* --- CTA BUTTON --- */
+        .btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 18px 45px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 100px;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(255, 51, 102, 0.4);
+            transition: 0.3s;
+        }
+
+        .btn:hover { transform: scale(1.05); background: #ff507a; }
+
+    </style>
+</head>
+<body>
+
+    <div id="heart-bg"></div>
+
+    <section>
+        <div class="container">
+            <div class="glass-panel">
+                <p style="letter-spacing: 5px; text-transform: uppercase; font-size: 0.9rem;">To the girl who owns my heart</p>
+                <h1>Sakshi</h1>
+                <h2 id="year">Happy new year 
+                    2026</h2>
+                <p>A new year is just another 365 days to love you more than I did the year before. Let's make this one unforgettable.</p>
+                <a href="#memories" class="btn">Scroll for a Surprise</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="memories">
+        <div class="container">
+            <h2 style="color: white; font-family: sans-serif; font-size: 2.5rem;">My Princess</h2>
+            <div class="gallery">
+                <div class="photo-card">
+                    <img src="https://i.ibb.co/Rk3VyhzM/Picsart-25-12-25-16-40-51-222.jpg" alt="Memory 1">
+                    <div class="photo-label">Pretty Girl...🥰💖</div>
+                </div>
+                <div class="photo-card">
+                    <img src="https://i.ibb.co/TxgWG3t2/Picsart-25-12-25-16-46-03-369.jpg" alt="Memory 2">
+                    <div class="photo-label">Your beautiful smile...💗💖</div>
+                </div>
+                <div class="photo-card">
+                    <img src="https://i.ibb.co/Vp5mWvYt/Picsart-25-12-25-16-36-12-344.jpg" alt="Memory 3">
+                    <div class="photo-label">Your Eyes..👀💗</div>
+                </div>
+                 <div class="photo-card">
+                    <img src="https://i.ibb.co/8DGNWwPD/Picsart-25-12-25-16-43-41-588.jpg" alt="Memory 4">
+                    <div class="photo-label">My Queen...💖👑</div>v
+                </div>
+                 <div class="photo-card">
+                    <img src="https://i.ibb.co/7NbsF1wS/Picsart-25-12-25-17-50-05-178.jpg"  alt="Memory 5">
+                    <div class="photo-label">💖💖💗💗🥰</div>v
+                </div>
+                 <div class="photo-card">
+                    <img src="https://i.ibb.co/kbRthrC/Picsart-25-12-25-16-46-59-328.jpg" alt="Memory 6">
+                    <div class="photo-label">Your dearest hubby...😅</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="glass-panel">
+                <h2>Why it's always you...</h2>
+                <div class="reasons">
+                    <div class="reason-item"><span class="heart-icon">❤</span> The way you laugh at the smallest things.</div>
+                    <div class="reason-item"><span class="heart-icon">❤</span> How you make me feel happy every time.</div>
+                    <div class="reason-item"><span class="heart-icon">❤</span> Your kindness, your love, and your soul.</div>
+                    <div class="reason-item"><span class="heart-icon">❤</span> Im so happy that you came into my life.</div>
+                    <div class="reason-item"><span class="heart-icon">❤</span> Because you are Sakshi, and that's enough.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h1>My Promise</h1>
+            <p>In 2026, I promise to be your biggest supporter, your best friend, and the one who never stops trying to win your heart every single day.</p>
+            <br>
+            <h2 style="font-size: 4rem;">I Love You So Much.</h2>
+        </div>
+    </section>
+
+    <script>
+        // Create Heart Background Rain
+        const bg = document.getElementById('heart-bg');
+        const heartCount = 50;
+
+        for (let i = 0; i < heartCount; i++) {
+            const heart = document.createElement('div');
+            heart.className = 'bg-heart';
+            heart.innerHTML = '❤';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            heart.style.animationDuration = (Math.random() * 10 + 5) + 's';
+            heart.style.animationDelay = Math.random() * 10 + 's';
+            bg.appendChild(heart);
+        }
+
+        // Smooth Scroll interaction
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
